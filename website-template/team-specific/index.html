@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Text Summarization Project">
+  <meta name="author" content="Shady Iskander & Mark Garas">
+
+  <title>Text Summarization</title>
+
+  <!-- Bootstrap core CSS -->
+  <link href="../vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom styles for this template -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    .navbar-brand img {
+      vertical-align: middle;
+      margin-right: 10px;
+    }
+
+    h1, h2 {
+      font-weight: bold;
+      color: #333;
+    }
+
+    p, ul, ol {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    table {
+      width: 100%;
+      margin-top: 20px;
+      margin-bottom: 30px;
+      border-collapse: collapse;
+      border: 1px solid #ddd;
+      background-color: #fff;
+    }
+
+    table th, table td {
+      padding: 12px;
+      text-align: center;
+      border: 1px solid #ddd;
+    }
+
+    table th {
+      background-color: #f4f4f4;
+      font-weight: bold;
+    }
+
+    .img-container img {
+      margin: 20px 0;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+    }
+
+    .footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 50px;
+    }
+
+    .footer a {
+      color: white;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+
+<body>
+
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark static-top">
+    <div class="container">
+      <a class="navbar-brand" href="../home.html">
+        <img src="resources/images/logo.png" alt="Logo" style="width: 50px; height: auto;">
+        Advanced Machine Learning
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item active">
+            <a class="nav-link" href="../home.html">Home<span class="sr-only">(current)</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Content -->
+  <div class="container">
+    <!-- Heading -->
+    <div class="row">
+      <div class="col-lg-12 text-center">
+        <h1 class="mt-5" style="color: #0056b3; font-size: 2.5rem;">Text Summarization</h1>
+        <ul class="list-unstyled">
+          <li style="font-size: 1.25rem; color: #666;">Shady Iskander 900204033</li>
+          <li style="font-size: 1.25rem; color: #666;">Mark Garas 900215330</li>
+        </ul>
+      </div>
+    </div>
+
+    
+  <!-- Problem Statement -->
+    <div class="row" style="padding: 20px;">
+      <div class="col-lg-12 text-left">
+        <h2 class="mt-5" style="color: #015779; font-size: 2.5rem;">Problem Statement</h2>
+        <p style="font-size: 1.25rem; line-height: 1.8;">
+          Text summarization focuses on condensing lengthy articles into concise and coherent summaries, retaining only the essential information. With the exponential growth of digital content, summarization has become crucial for saving time, improving comprehension, and enabling quick decision-making across various domains, such as news, research, and business insights.
+        </p>
+      </div>
+    </div>
+
+    <!-- Dataset -->
+    <div class="row" style="padding: 20px;">
+      <div class="col-lg-12 text-left">
+        <h2 class="mt-5" style="color: #015779; font-size: 2.5rem;">Dataset</h2>
+        <p style="font-size: 1.25rem; line-height: 1.8;">
+          The dataset used for this project is the
+          CNN/DailyMail dataset, a benchmark for
+          text summarization tasks. It consists of
+          news articles paired with corresponding
+          human-written summaries, providing a
+          rich source of long-form text and concise
+          abstracts. The dataset enables the training
+          and evaluation of models on abstractive
+          summarization, emphasizing coherence
+          and relevance in generated summaries.        </p>
+        <div class="img-container" align="center">
+          <img src="resources/images/dataset-card.jpg" class="img-fluid text-center" style="width:500px; height:auto;">
+        </div>
+      </div>
+    </div>
+
+    <!-- Input/Output Examples -->
+    <div class="row" style="padding: 20px;">
+      <div class="col-lg-12 text-left">
+        <h2 class="mt-5" style="color: #015779; font-size: 2.5rem;">Input/Output Examples</h2>
+        <div style="display: flex; justify-content: center; align-items: center;">
+          <div style="margin-right: 10px;">
+            <img src="resources/images/546707_1_En_20_Fig5_HTML.png" style="width: 600px; height: auto;">
+          </div>
+          <div>
+            <img src="resources/images/data.png" style="width: 600px; height: auto;">
+          </div>
+        </div>
+      </div>
+    </div>
+      
+      
+      
+    	<br/> <!-- Empty Line after the image -->
+      </div>
+    </div>
+
+
+    <div class="row" style="padding: 20px;">
+      <div class="col-lg-12 text-left">
+        <h2 class="mt-5" style="color: #015779; font-size: 2.5rem;">State of the art</h2>
+        <table>
+          <caption>Results</caption>
+          <thead>
+              <tr>
+                  <th>Model</th>
+                  <th>Year</th>
+                  <th>Rouge-1</th>
+                  <th>Rouge-2</th>
+                  <th>Rouge-3</th>
+              </tr>
+          </thead>
+          <tbody>
+              <tr>
+                  <td>BRIO</td>
+                  <td>2023</td>
+                  <td>50.30</td>
+                  <td>26.7</td>
+                  <td>41.60</td>
+              </tr>
+              <tr>
+                  <td>PEGASUS + SummaReranker</td>
+                  <td>2022</td>
+                  <td>49.07</td>
+                  <td>25.59</td>
+                  <td>40.40</td>
+              </tr>
+              <tr>
+                  <td>BertSumExtAbs</td>
+                  <td>2019</td>
+                  <td>38.81</td>
+                  <td>16.5</td>
+                  <td>31.27</td>
+              </tr>
+          </tbody>
+        </table>
+      
+        <p style="font-size: 1.25rem; line-height: 1.8;">
+          The BRIO model (Better Ranking with Introspective Optimization) enhances abstractive
+          text summarization by building on the strengths of BART and PEGASUS. BRIO inherits
+          BART’s robust encoder-decoder architecture and PEGASUS’s innovative pre-training
+          strategy, combining them with ranking-based loss functions and introspective
+          regularization. It generates multiple candidate summaries, evaluates their quality through
+          contrastive ranking, and prioritizes high-quality outputs. By aligning with metrics like
+          ROUGE, BRIO improves coherence and informativeness, outperforming both BART and
+          PEGASUS as standalone models.
+          Performance is measured using ROUGE metrics: ROUGE-1 (unigram overlap), ROUGE-2
+          (bigram overlap), ROUGE-3 (trigram overlap), and ROUGE-L (longest common
+          subsequence). These metrics ensure the generated summaries retain accuracy, fluency, and
+          semantic coherence. BRIO consistently achieves superior results across these evaluations.
+        </p>
+        
+
+      </div>
+    </div>
+
+    <div class="row" style="padding: 20px;">
+      <div class="col-lg-12 text-left">
+        <h2 class="mt-5" style="color: #015779; font-size: 2.5rem;">Original Model Architecture from Literature</h2>
+        <div class="img-container" align="center">
+          <img src="resources/images/mathematics-12-00521-g002-550.jpg" class="img-fluid text-center" style="width:700px; height:auto;">
+        </div>
+      </div>
+    </div>
+
+
+
+    <div class="row" style="padding: 20px;">
+      <div class="col-lg-12 text-left">
+        <h2 class="mt-5" style="color: #015779; font-size: 2.5rem;">Proposed Updates</h2>
+
+        <h5 class="mt-5">Update #1:</h5>
+        <p>New Metrics (SCS): Integrated NLI-based factual consistency checks. Added coherence-based re-ranking during beam search. BRIO Model Enhancements: Implemented data augmentation using sentence shuffling. Introduced length control through length penalties. Enhanced ROUGE Metrics: Evaluated using standard ROUGE metrics (ROUGE-1, ROUGE-2, ROUGE-3, ROUGE-L) where we added Rouge-L which assess fluency and sentence structure</p>
+
+        <div class="img-container" align="center">
+          <img src="resources/images/milestone1.png" class="img-fluid text-center" style="width: 800px; height: auto;">
+        </div>
+
+        <h5 class="mt-5">Update #2:</h5>
+        <p>New Metrics (SCS): Integrated a Semantic-Coherence Score using BERT embeddings to improve evaluation of coherence, factual consistency, and semantic alignment between the generated summary and source text. BRIO Model Enhancements: Data Augmentation: Added advanced techniques like synonym replacement and random insertion to make the model more robust to variations in input. Adaptive Length Control: Implemented dynamic length penalties to ensure concise summaries while retaining key information. Enhanced ROUGE Metrics: Semantic Weighting for n-grams: Modified ROUGE to weigh n-grams by semantic similarity, improving the alignment between summaries and the core content. Factual Accuracy Penalties: Integrated penalties for factual inaccuracies using an NLI-based method, boosting the model's factual consistency. Interpretation and Token Importance Token Gradients: Added a method to identify and visualize key tokens based on their influence, providing insights into the model’s focus and improving interpretability.</p>
+
+        <div class="img-container" align="center">
+          <img src="resources/images/milestone2.png" class="img-fluid text-center" style="width: 800px; height: auto;">
+        </div>
+      </div>
+    </div>
+
+
+    <div class="row" style="padding: 20px;">
+      <div class="col-lg-12 text-left">
+        <h2 class="mt-5" style="color: #015779; font-size: 2.5rem;">Results</h2>
+        <table>
+          <caption>Results</caption>
+          <thead>
+              <tr>
+                  <th>Model</th>
+                  <th>Rouge-1</th>
+                  <th>Rouge-2</th>
+                  <th>Rouge-3</th>
+                  <th>Rouge-L</th>
+                  <th>SCS</th>
+              </tr>
+          </thead>
+          <tbody>
+              <tr>
+                <td>BRIO</td>
+                <td>50.30</td>
+                <td>26.7</td>
+                <td>41.60</td>
+              </tr>
+              <tr>
+                  <td>BRIO Final</td>
+                  <td>75.00</td>
+                  <td>66.67</td>
+                  <td>42.50</td>
+                  <td>75.00</td>
+                  <td>81.26</td>
+              </tr>
+          </tbody>
+        </table>
+		<br/> <!-- Empty Line before the image -->
+	    <div class="img-container" align="center"> <!-- Block parent element -->
+      		<img src="resources/images/graph.png" class="img-fluid text-center" style="width: 800px; height: auto;">
+          <img src="resources/images/graph1.png" class="img-fluid text-center" style="width: 800px; height: auto;">
+    	</div>
+    	<br/> <!-- Empty Line after the image -->
+      </div>
+      <p style="font-size: 1.25rem; line-height: 1.8;"> The chart shows BRIO's improvements across
+        iterations. BRIO 2.0, after the first adjustments,
+        improves ROUGE-1 and ROUGE-2 scores. BRIO
+        3.0, following further enhancements, achieves the
+        highest scores across all metrics, outperforming
+        BERT, PEGASUS and previous versions of BRIO
+        in summarization quality.</p>
+    </div>
+
+
+    <div class="row" style="padding: 20px;">
+      <div class="col-lg-12 text-left">
+        <h2 class="mt-5" style="color: #015779; font-size: 2.5rem;">Technical report</h2>
+
+
+	 	<ul style="font-size: 1.25rem; line-height: 1.8;">
+		  <li>Programming framework: Python</li>
+		  <li>Worked on Google Collab and the shifted to local host(jupyter Notebok)</li>
+		  <li>We trained the BRIO model for a total of 6 hours 17 mins</li>
+		  <li>Number of epochs: 2</li>
+		  <li>Time per epoch: 3 hours and 8 mins </li>
+		  <li> Important detail and difficulty: Trains in a very long period due to the huge dataset, so we trained the model on a subset(1000 records) of the data. The sessions on Colab kept crashing, so we continued using jupyter notebook on local host.</li>
+		</ul> 
+      </div>
+    </div>
+
+    <div class="row" style="padding: 20px;">
+      <div class="col-lg-12 text-left">
+	    <h2 class="mt-5" style="color: #015779; font-size: 2.5rem;">Conclusion</h2>
+
+	    <p style="font-size: 1.25rem; line-height: 1.8;">
+        In conclusion, the BRIO model significantly advances abstractive text summarization, outperforming models like BART and PEGASUS. By combining robust architecture, innovative pre-training, and ranking-based loss functions, BRIO produces coherent and informative summaries. Future work will focus on refining ranking mechanisms, exploring applications in other domains, and integrating user feedback to enhance adaptability and performance. In the future we will need a more powerful device with more GPUs to tolerate the amount of the data and train the model using the whole dataset.
+		</p>
+
+	  </div>
+	</div>
+
+  <div class="row" style="padding: 20px;">
+    <div class="col-lg-12 text-left">
+	    <h2 class="mt-5" style="color: #015779; font-size: 2.5rem;">References</h2>
+
+	    <p>
+	    	List all references here, the following are only examples
+	    </p>
+
+		<ol>
+		  <li><a href="https://paperswithcode.com/task/text-summarization">Problem statement url</a></li>
+		  <li><a href="https://www.kaggle.com/datasets/sbhatti/news-summarization">Dataset URL</a></li>
+		  <li><a href="https://github.com/yixinL7/BRIO/blob/main/main.py">Model Reference URL</a></li>
+		</ol> 
+	  </div>
+	</div>
+
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2024 Practical Machine Deep Learning. All rights reserved.</p>
+  </div>
+</div>
+
+<!-- Bootstrap core JavaScript -->
+<script src="../vendor/jquery/jquery.slim.min.js"></script>
+<script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
